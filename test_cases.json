@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "question": "How many unique departments are in the dataset?",
+    "expected": "5",
+    "type": "deterministic"
+  },
+  {
+    "id": 2,
+    "question": "Which department has the highest total overtime hours?",
+    "expected": "Operations",
+    "type": "deterministic"
+  },
+  {
+    "id": 3,
+    "question": "Which manager has the lowest total overtime hours?",
+    "expected": "Johnson",
+    "type": "deterministic"
+  },
+  {
+    "id": 4,
+    "question": "What is the employee turnover rate?",
+    "expected": "not available",
+    "type": "deterministic"
+  },
+  {
+    "id": 5,
+    "question": "Summarise the key workforce risks in the dataset.",
+    "expected": "Should identify overtime, absence, and low productivity patterns",
+    "type": "llm"
+  }
+]
