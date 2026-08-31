@@ -1,0 +1,9 @@
+{
+  "total_questions": 15,
+  "total_passed": 10,
+  "overall_accuracy": 66.67,
+  "avg_latency": 11.84,
+  "avg_tokens": 19219.0,
+  "deterministic_evaluations": 12,
+  "llm_evaluations": 3
+}
